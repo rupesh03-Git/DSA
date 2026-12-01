@@ -47,7 +47,7 @@ def accuracy(predict, data) -> float:
 
 
 if __name__ == "__main__":
-    train, test = make_data(200), make_data(2000)   # learn on one set, evaluate on fresh data
+    train, test = make_data(1000), make_data(2000)   # learn on one set, evaluate on fresh data
     thr = learn_threshold(train)
 
     def learned_agent(t: float) -> int:

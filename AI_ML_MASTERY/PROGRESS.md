@@ -10,8 +10,8 @@
 | Chosen schedule | _pending your choice_ (recommended: Option C, 18–24 months) |
 | Weekly hours committed | _pending_ |
 | Current phase | Phase 0 — Understanding AI |
-| Current lesson | 0.1 — What is AI? |
-| Next milestone | Pass Lesson 0.1 check-in questions |
+| Current lesson | 0.2 — What does it mean to learn? (0.1 complete) |
+| Next milestone | Complete Lesson 0.2 |
 
 ## Phase status
 | Phase | Status | Target level | Current level | Assessment score |
@@ -41,7 +41,23 @@
 ## Concepts requiring revision
 | Concept | Issue observed | Planned fix | Date |
 |---|---|---|---|
-| — | | | |
+| Performance measure (PEAS) | Stated a decision strategy ("optimal decision") instead of a scorable outcome (win/draw/loss) | Re-check in Lesson 0.2 examples | 2026-12-02 |
+| Environment includes other agents | Omitted the opponent from chess environment | Revisit in Lesson 0.8 (adversarial search) | 2026-12-02 |
+| AI/ML/DL/GenAI classification | Classified by perceived sophistication, not mechanism: face-unlock → GenAI (should be DL), text-writing model → Symbolic (should be GenAI+DL) | Taught 3-question checklist; retry set issued | 2026-12-02 |
+
+## Lesson 0.1 check-in scores
+| Part | Topic | Score | Date |
+|---|---|---|---|
+| 1 | Rational agents (Google Maps) | 3/3 | 2026-12-01 |
+| 2 | PEAS (chess) | 2.5/4 | 2026-12-02 |
+| 3 | AI/ML/DL/GenAI map | 2.5/5 → retry 4/5 ✅ passed | 2026-12-02 |
+| 4 | Rules vs learning + coding challenge | 1.5/2 | 2026-12-02 |
+
+**Lesson 0.1 COMPLETE (2026-12-02).** Experiment reproduced correctly (10/50/200/1000 → learned acc 0.616/0.920/0.961/0.967).
+Open misconception: attributed evaluation noise (rule acc 0.933→0.926) to "data complexity" — taught sampling noise in test sets; recheck in Phase 2 (confidence intervals).
+
+Note: learner tends to answer without reasoning — reasoning now required and scored.
+Open misconception: search-based systems (A*) classed as "simple program" → clarified; recheck in Lesson 0.7.
 
 ## Projects
 | ID | Status | Rubric score | Repo/folder |

@@ -25,8 +25,8 @@ Shared folders: `PROJECTS/` (portfolio + one folder per active project), `DATASE
 ## Phase 0 lesson plan
 | Lesson | Title | Est. time | Status |
 |---|---|---|---|
-| 0.1 | What is AI? Intelligence, agents and the AI/ML/DL/GenAI map | 2 h | ▶ In progress |
-| 0.2 | What does it mean for a machine to *learn*? (T, P, E; function approximation) | 2 h | ⏳ |
+| 0.1 | What is AI? Intelligence, agents and the AI/ML/DL/GenAI map | 2 h | ✅ Complete (2026-12-02) |
+| 0.2 | What does it mean for a machine to *learn*? (T, P, E; function approximation) | 2 h | ▶ Next |
 | 0.3 | Learning paradigms: supervised, unsupervised, self-supervised, RL | 2 h | ⏳ |
 | 0.4 | Vocabulary of an ML system: features, labels, parameters, hyperparameters, train/val/test, inference | 2 h | ⏳ |
 | 0.5 | Discriminative vs generative models; types of AI problems | 2 h | ⏳ |
